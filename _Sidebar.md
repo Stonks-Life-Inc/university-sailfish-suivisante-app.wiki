@@ -1,0 +1,2 @@
+* [Stonks Life Inc. | Dossier Google drive](https://drive.google.com/drive/u/5/folders/1bQtkK4vP042KMM7XicmoGeMCtmSjA4VQ)
+* [Cahier des charges | Google doc](https://docs.google.com/document/d/1wrcYSXYnMIAXh2U8vvJLQHQRCNAE-gT3lHIscS0XcLs/edit#heading=h.sve4hg7jaja2)
